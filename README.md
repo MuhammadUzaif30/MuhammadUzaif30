@@ -15,11 +15,11 @@
 
 ### 👨‍💻 About Me
 
-* 🎓 Currently studying **Software Engineering** at Air University, Islamabad (Class of 2028).
-* 💼 Previously worked as a **Frontend Development Intern** at SincaAI (June 2026).
-* 🚀 Currently focusing on building scalable full-stack applications and mastering **Data Structures & Algorithms**.
-* 🔭 Actively seeking a **Full Stack Development internship** at a tech startup or software house.
-* 📍 Based in Rawalpindi, Pakistan.
+*  Currently studying **Software Engineering** at Air University, Islamabad (Class of 2028).
+*  Previously worked as a **Frontend Development Intern** at SincaAI (June 2026).
+*  Currently focusing on building scalable full-stack applications and mastering **Data Structures & Algorithms**.
+*  Actively seeking a **Full Stack Development internship** at a tech startup or software house.
+*  Based in Rawalpindi, Pakistan.
 
 ---
 

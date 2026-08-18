@@ -33,30 +33,6 @@
 
 ---
 
-### 🚀 Featured Projects
 
-* **AI-Powered Movie Recommendation System:** A hybrid recommendation engine utilizing AI concepts.
-* **Real-Time Chat Application:** Built entirely on the MERN stack for live communication.
-* **Netflix Clone:** A fully responsive streaming platform frontend.
-* **Restaurant Management System:** A C++ application leveraging Binary Search Trees and Queues.
 
----
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MuhammadUzaif30&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MuhammadUzaif30&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-### 🐍 Contribution Graph
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MuhammadUzaif30/MuhammadUzaif30/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MuhammadUzaif30/MuhammadUzaif30/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MuhammadUzaif30/MuhammadUzaif30/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>

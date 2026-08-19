@@ -16,9 +16,9 @@
 
 I'm a Software Engineering undergraduate at **Air University, Islamabad** (Class of 2028), focused on building real-time, full-stack web applications with the MERN stack.
 
-- 🔭 Previously a **Frontend Development Intern** at SincaAI (June 2026)
-- 🌱 Currently deepening my grasp of **Data Structures & Algorithms** in C++
-- 📍 Based in Rawalpindi, Pakistan
+-  Previously a **Frontend Development Intern** at SincaAI (June 2026)
+-  Currently deepening my grasp of **Data Structures & Algorithms** in C++
+-  Based in Rawalpindi, Pakistan
 
 <br>
 
@@ -51,31 +51,14 @@ I'm a Software Engineering undergraduate at **Air University, Islamabad** (Class
 
 <br>
 
-## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🎵 Wavelength</h3>
-      <p>A real-time synchronized music listening web app. Built with React (Vite) and Socket.io on the frontend, Node.js/Express and Socket.io on the backend, enabling shared playback state across connected users.</p>
-      <code>React</code> <code>Vite</code> <code>Node.js</code> <code>Socket.io</code>
-    </td>
-    <td width="50%">
-      <h3>🧮 CalcPro™</h3>
-      <p>A satirical calculator app with a fake paywall, animated terminal windows, and a mock BSOD screen — a playful take on dark-pattern SaaS UX.</p>
-      <code>JavaScript</code> <code>HTML/CSS</code>
-    </td>
-  </tr>
-</table>
-
-<br>
 
 ## GitHub Stats
 
 <br>
 
 <div align="center">
-<sub>Thanks for stopping by — always open to interesting conversations and collaborations.</sub>
+<sub>Thanks for stopping by — always open to interesting conversations.</sub>
 </div>
 
 

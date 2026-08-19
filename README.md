@@ -51,10 +51,6 @@ I'm a Software Engineering undergraduate at **Air University, Islamabad** (Class
 
 <br>
 
-
-
-## GitHub Stats
-
 <br>
 
 <div align="center">

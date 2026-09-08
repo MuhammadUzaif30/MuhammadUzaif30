@@ -17,7 +17,7 @@
 I'm a Software Engineering undergraduate at **Air University, Islamabad** (Class of 2028), focused on building real-time, full-stack web applications with the MERN stack.
 
 -  Previously a **Frontend Development Intern** at SincaAI (June 2026)
--  Currently deepening my grasp of **Data Structures & Algorithms** in C++
+-  Currently focusing on projects and working on my concepts on daily basis.
 -  Based in Rawalpindi, Pakistan
 
 <br>

@@ -14,7 +14,7 @@
 
 ## About
 
-I'm a Software Engineering undergraduate at **Air University, Islamabad** (Class of 2028), focused on building real-time, full-stack web applications with the MERN stack.
+I'm a Software Engineering undergraduate at **Air University, Islamabad**, focused on building real-time, full-stack web applications with the MERN stack.
 
 -  Previously a **Frontend Development Intern** at SincaAI (June 2026)
 -  Currently focusing on projects and working on my concepts on daily basis.
@@ -43,9 +43,11 @@ I'm a Software Engineering undergraduate at **Air University, Islamabad** (Class
 <br>
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
 <img src="https://img.shields.io/badge/JIRA-0052CC?style=flat-square&logo=jira&logoColor=white" />
+
 
 </div>
 

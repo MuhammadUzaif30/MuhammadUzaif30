@@ -9,8 +9,6 @@
   <a href="mailto:malikuzaif789@gmail.com"><img src="assets/links/email.svg" alt="Email" /></a>
 </p>
 
-I'm a Software Engineering student at **Air University, Islamabad**, living in Rawalpindi. I started with the MERN stack and now take projects all the way to production: TypeScript, containers, CI and AWS. In June 2026 I was a Frontend Development Intern at SincaAI.
-
 Right now I'm building **[DevMirror](https://github.com/MuhammadUzaif30/DevMirror)**, which maps how the files in a codebase connect.
 
 ## Highlights
